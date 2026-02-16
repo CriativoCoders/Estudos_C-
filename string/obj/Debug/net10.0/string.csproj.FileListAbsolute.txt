@@ -1,0 +1,14 @@
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\bin\Debug\net10.0\string.exe
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\bin\Debug\net10.0\string.deps.json
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\bin\Debug\net10.0\string.runtimeconfig.json
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\bin\Debug\net10.0\string.dll
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\bin\Debug\net10.0\string.pdb
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.AssemblyInfoInputs.cache
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.AssemblyInfo.cs
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.csproj.CoreCompileInputs.cache
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.dll
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\refint\string.dll
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.pdb
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\string.genruntimeconfig.cache
+C:\Users\talit\OneDrive\Documentos\EstudoC#\string\obj\Debug\net10.0\ref\string.dll
